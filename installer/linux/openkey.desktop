@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=OpenKey
+Comment=Offline-first password manager
+Exec=__EXEC_PATH__
+Icon=openkey
+Terminal=false
+Categories=Utility;Security;
+StartupWMClass=OpenKey
+Keywords=password;vault;yubikey;security;
